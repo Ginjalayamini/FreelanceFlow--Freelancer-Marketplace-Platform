@@ -4,7 +4,7 @@ A full-stack freelancer marketplace demo built for intelligent talent discovery,
 
 ---
 
-## Why This Fits Xeno
+## Why This Works
 
 FreelanceFlow is built around smarter engagement between clients and freelancers. It blends user profiles, project matching, skill signals, and outcome tracking into a marketplace experience that feels more like a growth platform than a simple listing app.
 
